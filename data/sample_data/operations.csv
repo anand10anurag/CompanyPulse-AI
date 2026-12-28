@@ -1,0 +1,5 @@
+Month,Region,Product,Orders,Completed,Delivered,On time,Processing hours,Capacity,Used capacity,Units,Labor hours,Operating costs
+2025-01,North,Kits,520,501,489,462,3.4,1140,1050,1330,962,224500
+2025-01,West,Passes,650,626,600,541,3.6,1400,1211,1720,1104,280400
+2025-02,North,Kits,571,520,510,473,4.1,1220,1198,1500,1108,247600
+2025-02,West,Passes,630,580,561,490,5.2,1500,1370,1530,1280,315000

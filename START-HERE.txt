@@ -1,0 +1,25 @@
+CompanyPulse AI 2.0   /   Windows
+
+1. Purana app Ctrl+C se band karo. Purana folder delete mat karo.
+2. Extract All se ye project ek NAYE private local folder mein rakho.
+3. Agar purani history chahiye, koi file analyse karne se PEHLE Import-History.bat
+   chalao. Purana folder select karo jisme app.py tha. Dono apps band hone chahiye.
+4. Run.bat double-click karo. Pehli baar internet chahiye. Console khula rakho.
+5. Browser khud nahi khule to http://127.0.0.1:8501 kholo.
+6. Report History > View Dashboard > Report options > Generate Updated Report.
+   Ye nayi PDF banayega. Purani PDF bhi history mein rahegi.
+7. Fresh start ke liye Upload Data > My file. docs/case-study ke andar
+   Infosys_FY26_Segments.xlsx select karo, phir Analyse File.
+8. AI Insights > Findings, Action plan, What-if, Check totals khol ke dekho.
+9. Ask Your Data mein "Which segment has the highest margin?" try karo.
+10. Installation ke baad Test.bat automated tests chalata hai.
+
+Optional Gemini
+Pehle app band karo. https://aistudio.google.com/apikey se apni private key lo.
+Setup-AI.bat double-click karo. Key paste karke Enter. Key type karte waqt dikhegi nahi.
+Key local .env file mein plain text mein rahegi. Kisi ko share mat karna.
+Run.bat se restart > AI Insights > Gemini. Prompt review karke permission do.
+Key ke bina bhi local analysis, What-if, Check totals, chat aur PDF kaam karte hain.
+
+Har baar isi folder se Run.bat kholna. History, uploads aur reports isi computer
+par hain. Backup ke liye app band karke database, data aur reports ko saath copy karo.
